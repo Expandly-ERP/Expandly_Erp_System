@@ -1,1 +1,6 @@
-"""Whitelisted API endpoints for expandly_core (called by the frontend)."""
+import frappe
+
+
+@frappe.whitelist(allow_guest=True)
+def whoami():
+    return {"user": frappe.session.user, "app": "expandly_erp"}
