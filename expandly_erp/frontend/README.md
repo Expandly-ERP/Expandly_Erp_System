@@ -1,6 +1,6 @@
 # frontend
 
-The React app of Expandly ERP (React 19, Vite, Tailwind CSS 4, JavaScript). It is still the default Vite starter page.
+The React app of Expandly ERP (React 19, TypeScript, Vite, Tailwind CSS 4). It is currently a minimal shell: home, dashboard and onboarding pages with placeholder content.
 
 ## Commands
 
@@ -8,8 +8,9 @@ Run these from this folder:
 
 ```bash
 yarn install --frozen-lockfile   # install dependencies
-yarn build                       # build into ../public
+yarn typecheck                   # TypeScript check
 yarn lint                        # run ESLint
+yarn build                       # type-check, then build into ../public
 yarn dev                         # Vite dev server (not connected to the Frappe backend yet)
 ```
 
@@ -21,11 +22,11 @@ The build writes `js/expandly_frontend.js` and `css/expandly_frontend.css` into 
 
 ## Structure
 
-| Folder | Contents |
-|---|---|
-| `src/app` | Router, providers, layout |
+| Folder                  | Contents                           |
+| ----------------------- | ---------------------------------- |
+| `src/app`               | Router, providers, layout          |
 | `src/features/<module>` | Pages and components of one module |
-| `src/components` | Shared UI components |
-| `src/hooks` | Shared React hooks |
-| `src/lib` | Frappe client, API helpers, utils |
-| `src/types` | Shared type definitions |
+| `src/components`        | Shared UI components               |
+| `src/hooks`             | Shared React hooks                 |
+| `src/lib`               | Frappe client, API helpers, utils  |
+| `src/types`             | Shared TypeScript types            |
