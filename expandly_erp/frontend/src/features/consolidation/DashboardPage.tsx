@@ -1,7 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { api } from "../../lib/api";
-import type { WhoAmI } from "../../types/api";
+import { useSession } from "../../hooks/useSession";
 
 const NAV = [
   "Overview",
@@ -24,21 +23,18 @@ const COMPANIES = [
   ["Project Management Co.", "Onboarding", "0.2M"],
 ];
 
-type MeState = { status: "loading" | "ok" | "error"; user: string };
-
 export default function DashboardPage() {
-  const [me, setMe] = useState<MeState>({ status: "loading", user: "" });
+  const { data, isPending, isError } = useSession();
 
   useEffect(() => {
-    api<WhoAmI>("expandly_erp.api.expandly_core.whoami")
-      .then((r) => {
-        if (r.user === "Guest")
-          window.location.href = "/login?redirect-to=/dashboard";
-        else setMe({ status: "ok", user: r.user });
-      })
-      .catch(() => setMe({ status: "error", user: "" }));
-  }, []);
+    if (data?.user === "Guest")
+      window.location.href = "/login?redirect-to=/dashboard";
+  }, [data]);
 
+  const me = {
+    status: isPending ? "loading" : isError ? "error" : "ok",
+    user: data?.user ?? "",
+  } as const;
   return (
     <div className="flex min-h-screen bg-slate-100 text-slate-900">
       <aside className="hidden w-60 shrink-0 flex-col gap-1 bg-slate-900 p-4 text-slate-200 md:flex">

@@ -1,16 +1,18 @@
 # Where does it go?
 
-| I want to add...                     | Put it in                                                  |
-| ------------------------------------ | ---------------------------------------------------------- |
-| A new DocType / Report / Page        | expandly_erp/<module>/ (via Desk, developer mode)          |
-| An API the React app calls           | expandly_erp/api/<module>.py (with @frappe.whitelist)      |
-| Business logic used by many modules  | expandly_erp/services/                                     |
-| A change to an ERPNext/HRMS DocType  | expandly_erp/hooks.py (doc_events / overrides) + fixtures/ |
-| A data migration                     | expandly_erp/patches/ + patches.txt                        |
-| A React page/component for a module  | expandly_erp/frontend/src/features/<module>/               |
-| A UI component used by many features | expandly_erp/frontend/src/components/                      |
-| The provisioning worker script       | services/provisioning/ (repo root, outside the package)    |
-| A diagram                            | docs/diagrams/                                             |
+| I want to add...                              | Put it in                                                           |
+| --------------------------------------------- | ------------------------------------------------------------------- |
+| A new DocType / Report / Page                 | expandly_erp/<module>/ (via Desk, developer mode)                   |
+| An API the React app calls                    | expandly_erp/api/<module>.py (with @frappe.whitelist)               |
+| Business logic used by many modules           | expandly_erp/services/                                              |
+| A change to an ERPNext/HRMS DocType           | expandly_erp/hooks.py (doc_events / overrides) + fixtures/          |
+| A data migration                              | expandly_erp/patches/ + patches.txt                                 |
+| A React page/component for a module           | expandly_erp/frontend/src/features/<module>/                        |
+| A UI component used by many features          | expandly_erp/frontend/src/components/                               |
+| The provisioning worker script                | services/provisioning/ (repo root, outside the package)             |
+| A diagram                                     | docs/diagrams/                                                      |
+| A response shape / API contract used by React | expandly_erp/frontend/src/services/contracts/ + docs/api-contracts/ |
+| A mock implementation of an API               | expandly_erp/frontend/src/services/mock/                            |
 
 Backend and frontend use the SAME module name:
 expandly_erp/accounting/ <-> expandly_erp/api/accounting.py <-> expandly_erp/frontend/src/features/accounting/

@@ -1,7 +1,5 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { api } from "../../lib/api";
-import type { WhoAmI } from "../../types/api";
+import { useSession } from "../../hooks/useSession";
 
 const MODULES = [
   ["Accounting", "Chart of accounts, journals and reports across the group."],
@@ -13,14 +11,8 @@ const MODULES = [
 ];
 
 export default function HomePage() {
-  const [user, setUser] = useState<string | null>(null);
-  useEffect(() => {
-    api<WhoAmI>("expandly_erp.api.expandly_core.whoami")
-      .then((r) => setUser(r.user))
-      .catch(() => setUser(null));
-  }, []);
-
-  const loggedIn = user && user !== "Guest";
+  const { data } = useSession();
+  const loggedIn = data !== undefined && data.user !== "Guest";
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
