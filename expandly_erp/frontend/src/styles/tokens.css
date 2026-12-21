@@ -1,7 +1,7 @@
 @theme {
 	/* ---------- Brand ---------- */
-	--color-primary: #6366f1; /* Figma: --color-primary */
-	--color-primary-hover: #4f46e5; /* Figma: --color-primary-hover */
+	--color-primary: #4f46e5; /* Figma: --color-primary */
+	--color-primary-hover: #6366f1; /* Figma: --color-primary-hover */
 	--color-primary-light: #eef2ff; /* Figma: --color-primary-light (container) */
 	--color-primary-border: #c7d2fe; /* Figma: --color-primary-border (subtle accent) */
 	--color-primary-foreground: #ffffff; /* ESTIMATE */
@@ -14,7 +14,7 @@
 	/* ---------- Borders ---------- */
 	--color-border-subtle: #e2e8f0; /* Figma: --color-border-subtle (delimiter) */
 	--color-border-focus: #cbd5e1; /* Figma: --color-border-focus (interactive) */
-	--color-ring: #6366f1; /* ESTIMATE: keyboard focus ring */
+	--color-ring: #4f46e5; /* ESTIMATE: keyboard focus ring */
 
 	/* ---------- Text ---------- */
 	--color-foreground: #0f172a; /* ESTIMATE */
@@ -40,7 +40,7 @@
 	--color-chart-4: #818cf8; /* Series 4: Contingency */
 
 	/* ---------- Typography ---------- */
-	--font-sans: ui-sans-serif, system-ui, sans-serif; /* TODO: Figma font */
+	--font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
 
 	/* ---------- Shape & elevation (ESTIMATES, Tailwind defaults) ---------- */
 	--radius-md: 0.375rem;
