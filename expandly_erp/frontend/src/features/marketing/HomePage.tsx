@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { useSession } from "../../hooks/useSession";
+import { useSession } from "@/hooks/useSession";
 
 const MODULES = [
   ["Accounting", "Chart of accounts, journals and reports across the group."],

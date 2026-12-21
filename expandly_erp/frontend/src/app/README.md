@@ -1,3 +1,3 @@
 # app
 
-Router, providers, layout shell.
+Providers, router, layouts and route guards.

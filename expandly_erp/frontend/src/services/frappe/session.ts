@@ -1,4 +1,4 @@
-import { api } from "../../lib/api";
+import { api } from "@/lib/api";
 import { sessionSchema, type SessionService } from "../contracts/session";
 
 export const frappeSessionService: SessionService = {
