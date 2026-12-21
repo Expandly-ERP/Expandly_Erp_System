@@ -6,6 +6,9 @@ import path from "node:path";
 export default defineConfig(({ command }) => ({
 	base: command === "build" ? "/assets/expandly_erp/" : "/",
 	plugins: [react(), tailwindcss()],
+	resolve: {
+		alias: { "@": path.resolve(import.meta.dirname, "src") },
+	},
 	build: {
 		outDir: path.resolve(import.meta.dirname, "../public"),
 		emptyOutDir: false,

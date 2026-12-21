@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { useSession } from "../../hooks/useSession";
+import { useSession } from "@/hooks/useSession";
 
 const NAV = [
   "Overview",

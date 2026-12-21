@@ -22,11 +22,13 @@ The build writes `js/expandly_frontend.js` and `css/expandly_frontend.css` into 
 
 ## Structure
 
-| Folder                  | Contents                           |
-| ----------------------- | ---------------------------------- |
-| `src/app`               | Router, providers, layout          |
-| `src/features/<module>` | Pages and components of one module |
-| `src/components`        | Shared UI components               |
-| `src/hooks`             | Shared React hooks                 |
-| `src/lib`               | Frappe client, API helpers, utils  |
-| `src/types`             | Shared TypeScript types            |
+| Folder                   | Contents                                              |
+| ------------------------ | ----------------------------------------------------- |
+| `src/app`                | Providers, router, layouts, route guards              |
+| `src/features/<feature>` | Screens and feature-specific components               |
+| `src/components`         | `ui/` primitives and composites shared by 2+ features |
+| `src/hooks`              | Cross-feature hooks                                   |
+| `src/lib`                | Pure utilities and the low-level Frappe fetch         |
+| `src/services`           | `contracts/`, `mock/` and `frappe/` data adapters     |
+| `src/styles`             | Design tokens                                         |
+| `src/test`               | Test setup and helpers                                |

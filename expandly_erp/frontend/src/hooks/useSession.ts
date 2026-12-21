@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { services } from "../services";
+import { services } from "@/services";
 
 export function useSession() {
   return useQuery({
